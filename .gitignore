@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# real student data (sample file is committed)
+data/students.json
+
+# uploaded files at runtime
+uploads/*
+!uploads/.gitkeep
+
+# logs
+npm-debug.*
+*.log
+
+# OS
+.DS_Store
